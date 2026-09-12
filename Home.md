@@ -1,7 +1,7 @@
-Welcome to the enforce-rules wiki!
-# Project Name Wiki
 
-Welcome to the **Project Name Wiki**.  
+# Enforce Rules Wiki
+
+Welcome to the **Enforce Rules Wiki**.  
 This wiki explains how to use the project, understand its purpose, and contribute.
 
 ## Pages
