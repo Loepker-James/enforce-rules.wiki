@@ -1,5 +1,3 @@
-# Wiki
-
 This wiki is intentionally empty.
 
 All documentation for this project lives directly in the repository:
